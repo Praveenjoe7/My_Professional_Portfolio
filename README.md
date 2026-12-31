@@ -33,6 +33,3 @@ Executive Producer | Production Management | AI Enthusiast
 - Artificial Intelligence
 - Github
 - AI tools and Automation
-- GitHub
-- AI Tools and Automation
--
